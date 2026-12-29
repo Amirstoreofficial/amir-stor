@@ -2504,3 +2504,17 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
     animation:none!important;
   }
 }
+
+
+/* Product 26 motion fix: animate relative top, not translate (translate is locked by !important rules above). */
+@keyframes amirAluminumVisibleFloatV103{
+  0%,100%{top:0;}
+  50%{top:-8px;}
+}
+#productGrid .product-card[data-product-detail="1022"] .product-visual img.product-photo{
+  position:relative!important;
+  top:0;
+  animation:amirAluminumVisibleFloatV103 3.6s ease-in-out infinite!important;
+  animation-play-state:running!important;
+  will-change:top;
+}
