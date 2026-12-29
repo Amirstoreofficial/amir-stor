@@ -2452,3 +2452,38 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
     max-height:170px!important;
   }
 }
+
+
+/* Product 26: match the visible product height of Jar Hexagon (ID 1003).
+   The aluminum source image has large transparent margins, so enlarge its canvas
+   while clipping it inside the same 170px image stage. */
+#productGrid .product-card[data-product-detail="1022"] .product-visual{
+  height:170px!important;
+  min-height:170px!important;
+  max-height:170px!important;
+  overflow:hidden!important;
+  display:grid!important;
+  place-items:center!important;
+  padding:0!important;
+}
+#productGrid .product-card[data-product-detail="1022"] .product-visual img.product-photo{
+  width:154%!important;
+  height:154%!important;
+  max-width:none!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  padding:0!important;
+  margin:0!important;
+  scale:1!important;
+  transform:none!important;
+  translate:none!important;
+  animation:none!important;
+}
+@media(max-width:600px){
+  #productGrid .product-card[data-product-detail="1022"] .product-visual{
+    height:155px!important;
+    min-height:155px!important;
+    max-height:155px!important;
+  }
+}
