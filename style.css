@@ -2249,23 +2249,20 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
 @media(max-width:560px){.tissue-price-stack strong{font-size:1.02em}.tissue-price-stack del{font-size:.76em}}
 
 
-/* Enlarge only the three-compartment container and Koala garbage-bag photos
-   in the main Amir products grid, matching the visual prominence of the foam item. */
-#productGrid .product-card[data-product-detail="1021"] .product-visual,
-#productGrid .product-card[data-product-detail="1020"] .product-visual{
-  overflow:hidden!important;
-}
+/* Match the actual product bounds to the tightly-cropped foam reference.
+   These two source images contain large empty margins, so cover crops the margins
+   instead of scaling the entire canvas and clipping the product. */
 #productGrid .product-card[data-product-detail="1021"] .product-visual .product-photo,
 #productGrid .product-card[data-product-detail="1020"] .product-visual .product-photo{
   display:block!important;
   width:100%!important;
   height:100%!important;
-  max-width:100%!important;
-  max-height:100%!important;
-  object-fit:contain!important;
-  object-position:center!important;
+  max-width:none!important;
+  max-height:none!important;
+  object-fit:cover!important;
+  object-position:center 50%!important;
   padding:0!important;
   background:transparent!important;
-  transform:scale(1.8)!important;
-  transform-origin:center center!important;
+  transform:none!important;
+  translate:none!important;
 }
