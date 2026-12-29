@@ -43,9 +43,24 @@ function openProductDetail(id){
   const p=products.find(x=>x.id==id);if(!p)return;
   const modal=$("#productModal");clearTimeout(detailCloseTimer);modal.classList.remove("is-closing");
   $("#detailTitle").textContent=p.name||"جزئیات محصول";
-  $("#detailImage").src=p.image||"";$("#detailImage").alt=p.name||"";$("#detailImage").classList.remove("detail-photo-float");
-  $("#detailImage").onerror=()=>{$("#detailImage").hidden=true;$("#detailPlaceholder").hidden=false;$("#detailPlaceholder").textContent="تصویر واقعی این محصول در دسترس نیست"};
-  $("#detailImage").hidden=!p.image;$("#detailPlaceholder").hidden=!!p.image;
+  const detailImage=$("#detailImage"),detailPlaceholder=$("#detailPlaceholder");
+  detailImage.onload=()=>{detailImage.hidden=false;detailPlaceholder.hidden=true;};
+  detailImage.onerror=()=>{
+    if(p.id==1023 && !detailImage.dataset.triedLegacy){
+      detailImage.dataset.triedLegacy="1";
+      detailImage.src="./images/27.jpg?v=20261229-3";
+      return;
+    }
+    detailImage.hidden=true;detailPlaceholder.hidden=false;
+    detailPlaceholder.textContent="تصویر واقعی این محصول در دسترس نیست";
+  };
+  detailImage.removeAttribute("src");
+  detailImage.alt=p.name||"";
+  detailImage.classList.remove("detail-photo-float");
+  detailImage.dataset.triedLegacy="";
+  detailImage.hidden=!p.image;
+  detailPlaceholder.hidden=!!p.image;
+  if(p.image) detailImage.src=p.image.startsWith("/")?p.image:"./"+p.image.replace("./","");
   $("#detailCategory").textContent=p.category||"";
   $("#detailDescription").textContent=p.description||"توضیحی ثبت نشده است.";
   const specs=[
