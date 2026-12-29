@@ -2311,3 +2311,34 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
   transform:none!important;
   translate:none!important;
 }
+
+
+/* Product 26: crop the large transparent canvas, while keeping every aluminum piece visible */
+#productGrid .product-card[data-product-detail="1022"] .product-visual{
+  height:230px!important;
+  min-height:230px!important;
+  aspect-ratio:auto!important;
+  overflow:hidden!important;
+  padding:0!important;
+}
+#productGrid .product-card[data-product-detail="1022"] .product-visual .product-photo{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:none!important;
+  max-height:none!important;
+  object-fit:cover!important;
+  object-position:50% 50%!important;
+  padding:0!important;
+  margin:0!important;
+  scale:1!important;
+  transform:none!important;
+  translate:none!important;
+  animation:none!important;
+}
+@media(max-width:600px){
+  #productGrid .product-card[data-product-detail="1022"] .product-visual{
+    height:150px!important;
+    min-height:150px!important;
+  }
+}
