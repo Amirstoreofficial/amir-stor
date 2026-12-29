@@ -328,5 +328,21 @@ window.AMIR_PRODUCTS = [
     salesUnits: ["عدد", "بسته"],
     motion: true,
     symbol: "▣"
+  },,
+
+  {
+    id: 1020,
+    name: "کیسه زباله کوالا",
+    category: "کیسه‌ها",
+    description: "کیسه زباله کوالا؛ سایز ۲۵×۳۵ سانتی‌متر، بسته ۲۰۰ عددی و استفاده آسان.",
+    image: "images/24.png?v=20261229-1",
+    dimensions: "۲۵×۳۵ سانتی‌متر",
+    packCount: 200,
+    price: null,
+    packPrice: null,
+    unit: "بسته",
+    salesUnits: ["بسته"],
+    motion: true,
+    symbol: "▤"
   },
 ];
