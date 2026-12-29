@@ -2518,3 +2518,36 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
   animation-play-state:running!important;
   will-change:top;
 }
+
+
+/* Product 27 — use the same 170px product-image stage as Jar Hexagon (ID 1003).
+   Crop the tall transparent canvas around the wide tray so the product fills the card naturally. */
+#productGrid .product-card[data-product-detail="1023"] .product-visual{
+  height:170px!important;
+  min-height:170px!important;
+  max-height:170px!important;
+  display:grid!important;
+  place-items:center!important;
+  overflow:hidden!important;
+  padding:0!important;
+}
+#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:100%!important;
+  max-height:100%!important;
+  object-fit:cover!important;
+  object-position:center 55%!important;
+  padding:0!important;
+  margin:0!important;
+  transform:none!important;
+  scale:1!important;
+}
+@media(max-width:600px){
+  #productGrid .product-card[data-product-detail="1023"] .product-visual{
+    height:clamp(66px,19vw,112px)!important;
+    min-height:0!important;
+    max-height:none!important;
+  }
+}
