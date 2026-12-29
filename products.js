@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1022,
+    name: "ظرف آلومینیومی",
+    category: "ظروف آلومینیومی",
+    description: "ظرف آلومینیومی در ابعاد مختلف؛ برای اطلاع از مشخصات، قیمت و تعداد در بسته با فروشگاه تماس بگیرید.",
+    image: "images/26.jpg?v=20261229-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▣"
+  },
+
+  {
     id: 1021,
     name: "ظرف سه‌خانه",
     category: "ظروف پلاستیکی",
