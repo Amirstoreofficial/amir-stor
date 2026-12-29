@@ -52,6 +52,7 @@ function openProductDetail(id){
     ...(p.discountPrice!=null?[{title:"قیمت قبل از تخفیف",value:money(p.price),note:"قیمت فروش قبلی"},{title:"قیمت با تخفیف ویژه",value:money(p.discountPrice),note:"قیمت نهایی فروش هر بسته"}]:[{title:"قیمت هر عدد",value:p.price!=null?money(p.price):"استعلام قیمت",note:"قیمت مستقل فروش یک عدد"},{title:"قیمت هر بسته",value:p.packPrice!=null?money(p.packPrice):"استعلام قیمت",note:"قیمت مستقل فروش یک بسته"}]),
     {title:"تعداد در بسته",value:packageQuantity(p)?new Intl.NumberFormat("fa-IR").format(packageQuantity(p))+" عدد":null,note:"از فیلد تعداد بسته یا توضیحات محصول خوانده می‌شود"},
     {title:"واحد فروش",value:productUnits(p).join("، "),note:"واحدهای قابل انتخاب برای فروش"},
+    {title:"جنس محصول",value:p.material||null,note:"جنس و مواد اولیه محصول"},
     {title:"ابعاد محصول",value:p.dimensions||null,note:"اندازه و ابعاد اعلام‌شده محصول"},
     {title:"حجم محصول",value:p.volume||null,note:"ظرفیت اعلام‌شده محصول"},
     {title:"قطر دهانه",value:p.mouthSize||null,note:"اندازه دهانه یا محل ورودی بطری"},
