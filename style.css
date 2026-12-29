@@ -2342,3 +2342,29 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
     min-height:150px!important;
   }
 }
+
+
+/* Product 26 — exactly match the three-compartment container card sizing and restore float motion */
+#productGrid .product-card[data-product-detail="1022"] .product-visual{
+  height:auto!important;
+  min-height:0!important;
+  aspect-ratio:4/3!important;
+  overflow:visible!important;
+  padding:0!important;
+}
+#productGrid .product-card[data-product-detail="1022"] .product-visual .product-photo{
+  display:block!important;
+  width:92%!important;
+  height:92%!important;
+  max-width:92%!important;
+  max-height:92%!important;
+  object-fit:cover!important;
+  object-position:center 50%!important;
+  padding:0!important;
+  margin:auto!important;
+  scale:.94!important;
+  transform-origin:50% 65%!important;
+  translate:none!important;
+  animation:amirProductFloat 4.8s ease-in-out infinite!important;
+  will-change:transform,filter;
+}
