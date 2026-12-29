@@ -2294,3 +2294,20 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
   margin:auto!important;
   scale:.94!important;
 }
+
+
+/* Product 26 — show the complete aluminum-container image with breathing room */
+#productGrid .product-card[data-product-detail="1022"] .product-visual .product-photo{
+  display:block!important;
+  width:82%!important;
+  height:82%!important;
+  max-width:82%!important;
+  max-height:82%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  padding:0!important;
+  margin:auto!important;
+  scale:1!important;
+  transform:none!important;
+  translate:none!important;
+}
