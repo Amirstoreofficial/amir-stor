@@ -2568,3 +2568,8 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
 /* Product 1023: slightly smaller card image, matching the Jar Hexagon visual scale. */
 #productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(1.10)!important;transform-origin:center center!important;}
 @media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(1.08)!important;}}
+
+
+/* Product 1023: reduce the tray slightly more to match neighboring product imagery. */
+#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(.94)!important;transform-origin:center center!important;}
+@media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(.92)!important;}}
