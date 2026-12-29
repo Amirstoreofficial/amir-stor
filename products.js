@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1024,
+    name: "ظرف سس‌خوری",
+    category: "ظروف پلاستیکی",
+    description: "ظرف سس‌خوری؛ مناسب سرو و بسته‌بندی انواع سس.",
+    image: "./images/28.jpg?v=20261229-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▣"
+  },
+
+  {
     id: 1023,
     name: "ظرف کرکره‌ای",
     category: "ظروف پلاستیکی",
