@@ -1,6 +1,21 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1021,
+    name: "ظرف سه‌خانه",
+    category: "ظروف پلاستیکی",
+    description: "ظرف سه‌خانه از جنس پلی‌پروپیلن (PP)، مناسب بسته‌بندی و سرو غذا به‌صورت تفکیک‌شده. برای اطلاع از قیمت، تعداد در بسته و جزئیات سفارش با ما تماس بگیرید.",
+    image: "images/25.jpg?v=20261229-1",
+    material: "پلی‌پروپیلن (PP)",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▣"
+  },
+
+  {
     id: 1020,
     name: "کیسه زباله کوالا",
     category: "کیسه‌ها",
@@ -343,7 +358,5 @@ window.AMIR_PRODUCTS = [
     salesUnits: ["عدد", "بسته"],
     motion: true,
     symbol: "▣"
-  },,
-
-
+  }
 ];
