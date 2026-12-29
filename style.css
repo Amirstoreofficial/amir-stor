@@ -2573,3 +2573,9 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
 /* Product 1023: reduce the tray slightly more to match neighboring product imagery. */
 #productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(.94)!important;transform-origin:center center!important;}
 @media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(.92)!important;}}
+
+
+/* Product 1023: match the 872x440 landscape frame used by the single-serve foam container. */
+#productGrid .product-card[data-product-detail="1023"] .product-visual{aspect-ratio:872/440!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:hidden!important;display:grid!important;place-items:center!important;padding:0!important;}
+#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:50% 68%!important;transform:none!important;padding:0!important;margin:0!important;}
+@media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual{aspect-ratio:872/440!important;height:auto!important;}}
