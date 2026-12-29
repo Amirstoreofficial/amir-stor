@@ -2281,3 +2281,16 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
   margin:auto!important;
   scale:.94!important;
 }
+
+
+/* Product 26 — match the image size of the two previous catalog products */
+#productGrid .product-card[data-product-detail="1022"] .product-visual .product-photo{
+  width:92%!important;
+  height:92%!important;
+  max-width:92%!important;
+  max-height:92%!important;
+  object-fit:cover!important;
+  padding:0!important;
+  margin:auto!important;
+  scale:.94!important;
+}
