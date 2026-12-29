@@ -2563,3 +2563,8 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
 #productGrid .product-card[data-product-detail="1023"] .product-visual{overflow:hidden!important;display:grid!important;place-items:center!important;}
 #productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center bottom!important;transform:scale(1.28)!important;transform-origin:center bottom!important;padding:0!important;margin:0!important;}
 @media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(1.24)!important;}}
+
+
+/* Product 1023: slightly smaller card image, matching the Jar Hexagon visual scale. */
+#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(1.10)!important;transform-origin:center center!important;}
+@media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(1.08)!important;}}
