@@ -2247,3 +2247,18 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
 .product-card-meta .tissue-price-stack strong,.offer-card-bottom .tissue-price-stack strong{color:#d71920!important}
 .product-card-meta .tissue-price-stack,.offer-card-bottom .tissue-price-stack{margin-inline-end:auto}
 @media(max-width:560px){.tissue-price-stack strong{font-size:1.02em}.tissue-price-stack del{font-size:.76em}}
+
+
+/* Enlarge only the three-compartment container and Koala garbage-bag photos
+   in the main Amir products grid, matching the visual prominence of the foam item. */
+#productGrid .product-card[data-product-detail="1021"] .product-visual .product-photo,
+#productGrid .product-card[data-product-detail="1020"] .product-visual .product-photo{
+  width:94%!important;
+  height:94%!important;
+  max-width:94%!important;
+  max-height:94%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  padding:0!important;
+  background:transparent!important;
+}
