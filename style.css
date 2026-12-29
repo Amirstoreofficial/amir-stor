@@ -2575,7 +2575,7 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
 @media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(.92)!important;}}
 
 
-/* Product 1023: match the 872x440 landscape frame used by the single-serve foam container. */
+/* Product 1023: fixed landscape frame; preserve the entire PNG without cropping. */
 #productGrid .product-card[data-product-detail="1023"] .product-visual{aspect-ratio:872/440!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:hidden!important;display:grid!important;place-items:center!important;padding:0!important;}
-#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:50% 68%!important;transform:none!important;padding:0!important;margin:0!important;}
-@media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual{aspect-ratio:872/440!important;height:auto!important;}}
+#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important;padding:0!important;margin:0!important;}
+@media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual{aspect-ratio:872/440!important;}}
