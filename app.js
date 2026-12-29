@@ -56,6 +56,7 @@ function openProductDetail(id){
   };
   detailImage.removeAttribute("src");
   detailImage.alt=p.name||"";
+  detailImage.dataset.productDetail=String(p.id);
   detailImage.classList.remove("detail-photo-float");
   detailImage.dataset.triedLegacy="";
   detailImage.hidden=!p.image;
