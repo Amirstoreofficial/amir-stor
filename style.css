@@ -2368,3 +2368,42 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
   animation:amirProductFloat 4.8s ease-in-out infinite!important;
   will-change:transform,filter;
 }
+
+
+/* Restore the shared floating motion animation (the referenced keyframe was missing) */
+@keyframes amirProductFloat{
+  0%,100%{transform:translate3d(0,0,0) rotate(0deg)}
+  25%{transform:translate3d(0,-7px,0) rotate(-1deg)}
+  50%{transform:translate3d(0,-3px,0) rotate(0.7deg)}
+  75%{transform:translate3d(0,-8px,0) rotate(-0.6deg)}
+}
+
+/* Aluminum container: same visual frame and image scale as the three-compartment product */
+#productGrid .product-card[data-product-detail="1022"] .product-visual{
+  height:190px!important;
+  min-height:190px!important;
+  aspect-ratio:4/3!important;
+  overflow:hidden!important;
+  padding:0!important;
+}
+#productGrid .product-card[data-product-detail="1022"] .product-visual .product-photo{
+  display:block!important;
+  width:92%!important;
+  height:92%!important;
+  max-width:92%!important;
+  max-height:92%!important;
+  object-fit:cover!important;
+  object-position:center 50%!important;
+  padding:0!important;
+  margin:auto!important;
+  scale:.94!important;
+  transform-origin:50% 65%!important;
+  animation:amirProductFloat 4.8s ease-in-out infinite!important;
+  will-change:transform,filter;
+}
+@media(max-width:600px){
+  #productGrid .product-card[data-product-detail="1022"] .product-visual{
+    height:112px!important;
+    min-height:112px!important;
+  }
+}
