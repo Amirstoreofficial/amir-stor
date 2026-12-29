@@ -1,6 +1,19 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1023,
+    name: "ظرف کرکره‌ای",
+    category: "ظروف پلاستیکی",
+    description: "ظرف کرکره‌ای در ابعاد مختلف.",
+    image: "images/27.jpg?v=20261229-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▣"
+  },
+  {
     id: 1022,
     name: "ظرف آلومینیومی",
     category: "ظروف آلومینیومی",
