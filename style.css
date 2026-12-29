@@ -2551,3 +2551,8 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
     max-height:none!important;
   }
 }
+
+
+/* Product 27: crop transparent canvas so the real tray fills the product frame. */
+#productGrid .product-card[data-product-detail="1023"] .product-visual{overflow:hidden!important;padding:0!important;}
+#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 70%!important;padding:0!important;margin:0!important;max-width:none!important;max-height:none!important;}
