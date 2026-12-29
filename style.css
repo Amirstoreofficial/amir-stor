@@ -2553,6 +2553,7 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
 }
 
 
-/* Product 27: crop transparent canvas so the real tray fills the product frame. */
-#productGrid .product-card[data-product-detail="1023"] .product-visual{overflow:hidden!important;padding:0!important;}
-#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 70%!important;padding:0!important;margin:0!important;max-width:none!important;max-height:none!important;}
+/* Product 27: fit the complete tray inside the same product-image frame without cropping. */
+#productGrid .product-card[data-product-detail="1023"] .product-visual{height:170px!important;min-height:170px!important;max-height:170px!important;display:grid!important;place-items:center!important;overflow:hidden!important;padding:0!important;}
+#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;padding:0!important;margin:0!important;max-width:100%!important;max-height:100%!important;}
+@media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual{height:clamp(66px,19vw,112px)!important;min-height:0!important;max-height:none!important;}}
