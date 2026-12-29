@@ -2487,3 +2487,20 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
     max-height:155px!important;
   }
 }
+
+
+/* Product 26 — gentle floating motion, matching the catalog's animated products */
+@keyframes amirAluminumJarFloat{
+  0%,100%{translate:0 0;}
+  50%{translate:0 -8px;}
+}
+#productGrid .product-card[data-product-detail="1022"] .product-visual img.product-photo{
+  animation:amirAluminumJarFloat 3.8s ease-in-out infinite!important;
+  animation-play-state:running!important;
+  will-change:translate;
+}
+@media(prefers-reduced-motion:reduce){
+  #productGrid .product-card[data-product-detail="1022"] .product-visual img.product-photo{
+    animation:none!important;
+  }
+}
