@@ -1,6 +1,21 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1020,
+    name: "کیسه زباله کوالا",
+    category: "کیسه‌ها",
+    description: "کیسه زباله کوالا؛ سایز ۲۵×۳۵ سانتی‌متر، بسته ۲۰۰ عددی و استفاده آسان.",
+    image: "images/24.png?v=20261229-1",
+    dimensions: "۲۵×۳۵ سانتی‌متر",
+    packCount: 200,
+    price: null,
+    packPrice: null,
+    unit: "بسته",
+    salesUnits: ["بسته"],
+    motion: true,
+    symbol: "▤"
+  },
+  {
     id: 1001,
     name: "بطری گرد ۱۰۰۰ سی‌سی",
     category: "بطری و جار",
@@ -330,19 +345,5 @@ window.AMIR_PRODUCTS = [
     symbol: "▣"
   },,
 
-  {
-    id: 1020,
-    name: "کیسه زباله کوالا",
-    category: "کیسه‌ها",
-    description: "کیسه زباله کوالا؛ سایز ۲۵×۳۵ سانتی‌متر، بسته ۲۰۰ عددی و استفاده آسان.",
-    image: "images/24.png?v=20261229-1",
-    dimensions: "۲۵×۳۵ سانتی‌متر",
-    packCount: 200,
-    price: null,
-    packPrice: null,
-    unit: "بسته",
-    salesUnits: ["بسته"],
-    motion: true,
-    symbol: "▤"
-  },
+
 ];
