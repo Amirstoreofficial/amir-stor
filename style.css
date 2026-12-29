@@ -2557,3 +2557,9 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
 #productGrid .product-card[data-product-detail="1023"] .product-visual{height:170px!important;min-height:170px!important;max-height:170px!important;display:grid!important;place-items:center!important;overflow:hidden!important;padding:0!important;}
 #productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;padding:0!important;margin:0!important;max-width:100%!important;max-height:100%!important;}
 @media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual{height:clamp(66px,19vw,112px)!important;min-height:0!important;max-height:none!important;}}
+
+
+/* Product 1023: enlarge the tray within its frame while keeping the complete item visible. */
+#productGrid .product-card[data-product-detail="1023"] .product-visual{overflow:hidden!important;display:grid!important;place-items:center!important;}
+#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;object-position:center bottom!important;transform:scale(1.28)!important;transform-origin:center bottom!important;padding:0!important;margin:0!important;}
+@media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{transform:scale(1.24)!important;}}
