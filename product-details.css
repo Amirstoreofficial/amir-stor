@@ -84,5 +84,5 @@
 }
 
 
-/* Product 27 detail image: crop excess transparent canvas while preserving the full tray. */
-#detailImage[data-product-detail="1023"]{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:50% 70%!important;}
+/* Product 27 detail image: show the complete tray, centered, with no crop. */
+#detailImage[data-product-detail="1023"]{width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;}
