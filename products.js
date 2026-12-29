@@ -5,7 +5,7 @@ window.AMIR_PRODUCTS = [
     name: "ظرف کرکره‌ای",
     category: "ظروف پلاستیکی",
     description: "ظرف کرکره‌ای در ابعاد مختلف.",
-    image: "./images/27.png?v=20261229-5",
+    image: "./images/27-crop.svg?v=20261229-1",
     price: null,
     packPrice: null,
     unit: "عدد",
