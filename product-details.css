@@ -92,5 +92,5 @@
 #detailImage[data-product-detail="1023"]{width:100%!important;height:100%!important;max-width:none!important;max-height:520px!important;object-fit:contain!important;object-position:center center!important;transform:scale(1.16)!important;transform-origin:center center!important;}
 
 
-/* Product 1023: landscape image window matching the 872x440 source ratio. */
-#detailImage[data-product-detail="1023"]{display:block!important;width:100%!important;height:auto!important;aspect-ratio:872/440!important;max-width:100%!important;max-height:none!important;object-fit:cover!important;object-position:50% 68%!important;transform:none!important;}
+/* Product 1023 detail: keep the complete tray visible, never crop or enlarge. */
+#detailImage[data-product-detail="1023"]{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important;aspect-ratio:auto!important;}
