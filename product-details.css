@@ -94,3 +94,16 @@
 
 /* Product 1023 detail: keep the complete tray visible, never crop or enlarge. */
 #detailImage[data-product-detail="1023"]{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important;aspect-ratio:auto!important;}
+
+
+/* AMIR STORE brand palette refresh for product details — colors only. */
+.product-detail-panel{background:#fff!important;color:#09143d!important}
+.product-modal-backdrop{background:#09143ddb!important}
+.detail-close{color:#09143d!important}
+.detail-image-wrap{background:#f3f5fb!important}
+.detail-image-wrap>small{color:#66708a!important}
+.detail-content{color:#09143d!important}
+.detail-content h2,.detail-spec b{color:#09143d!important}
+.detail-content>p{color:#66708a!important}
+.detail-spec{background:#f5f6fc!important;border-color:#e1e4ef!important}
+.detail-spec small,.detail-spec span{color:#66708a!important}
