@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1029,
+    name: "لیوان یکبارمصرف",
+    category: "ظروف پلاستیکی",
+    description: "لیوان یکبارمصرف؛ مناسب سرو انواع نوشیدنی‌های سرد و گرم.",
+    image: "./images/33.jpg?v=20261230-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▣"
+  },
+
+  {
     id: 1028,
     name: "سه‌پایه پیتزا",
     category: "ظروف پلاستیکی",
