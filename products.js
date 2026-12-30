@@ -1,6 +1,21 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1026,
+    name: "قاشق لاکچری",
+    brand: "MG PLAST",
+    category: "ظروف پلاستیکی",
+    description: "قاشق لاکچری برند MG PLAST؛ مناسب سرو غذا و پذیرایی.",
+    image: "./images/30.jpg?v=20261230-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▤"
+  },
+
+  {
     id: 1025,
     name: "پاکت ساندویچ متالایز",
     category: "پاکت‌ها",
