@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1025,
+    name: "پاکت ساندویچ متالایز",
+    category: "پاکت‌ها",
+    description: "پاکت ساندویچ متالایز؛ مناسب بسته‌بندی ساندویچ و مواد غذایی.",
+    image: "./images/29.jpg?v=20261230-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▤"
+  },
+
+  {
     id: 1024,
     name: "ظرف سس‌خوری",
     category: "ظروف پلاستیکی",
