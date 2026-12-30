@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1028,
+    name: "سه‌پایه پیتزا",
+    category: "ظروف پلاستیکی",
+    description: "سه‌پایه پیتزا؛ مناسب قرارگیری داخل جعبه پیتزا و جلوگیری از تماس درِ جعبه با سطح پیتزا.",
+    image: "./images/32.jpg?v=20261230-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▣"
+  },
+
+  {
     id: 1027,
     name: "قاشق غذاخوری ۵۰۰ گرمی",
     brand: "Tak Zarf",
