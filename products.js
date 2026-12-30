@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1030,
+    name: "لانچ باکس اسلایسی",
+    category: "ظروف پلاستیکی",
+    description: "لانچ باکس اسلایسی؛ مناسب بسته‌بندی و عرضه انواع ساندویچ و مواد غذایی.",
+    image: "./images/34.jpg?v=20261230-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▣"
+  },
+
+  {
     id: 1029,
     name: "لیوان یکبارمصرف",
     category: "ظروف پلاستیکی",
