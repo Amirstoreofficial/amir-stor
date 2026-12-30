@@ -1,6 +1,22 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1027,
+    name: "قاشق غذاخوری ۵۰۰ گرمی",
+    brand: "Tak Zarf",
+    category: "ظروف پلاستیکی",
+    description: "قاشق غذاخوری برند Tak Zarf، بسته ۵۰۰ گرمی؛ مناسب سرو غذا و پذیرایی.",
+    image: "./images/31.jpg?v=20261230-1",
+    weight: "۵۰۰ گرم",
+    price: null,
+    packPrice: null,
+    unit: "بسته",
+    salesUnits: ["بسته"],
+    motion: true,
+    symbol: "▤"
+  },
+
+  {
     id: 1026,
     name: "قاشق لاکچری",
     brand: "MG PLAST",
