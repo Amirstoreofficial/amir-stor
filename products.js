@@ -1,6 +1,21 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1031,
+    name: "لیوان اقتصادی",
+    brand: "Pira Plastic",
+    category: "ظروف پلاستیکی",
+    description: "لیوان اقتصادی برند Pira Plastic؛ بسته ۵۰۰ عددی.",
+    image: "./images/35.jpg?v=20261230-1",
+    price: null,
+    packPrice: null,
+    unit: "بسته",
+    salesUnits: ["بسته"],
+    motion: true,
+    symbol: "▣"
+  },
+
+  {
     id: 1030,
     name: "لانچ باکس اسلایسی",
     category: "ظروف پلاستیکی",
