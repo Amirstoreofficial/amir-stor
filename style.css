@@ -2579,3 +2579,45 @@ body.modal-open .amir-product-flight-object{display:none!important;opacity:0!imp
 #productGrid .product-card[data-product-detail="1023"] .product-visual{aspect-ratio:872/440!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:hidden!important;display:grid!important;place-items:center!important;padding:0!important;}
 #productGrid .product-card[data-product-detail="1023"] .product-visual img.product-photo{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;transform:none!important;padding:0!important;margin:0!important;}
 @media(max-width:600px){#productGrid .product-card[data-product-detail="1023"] .product-visual{aspect-ratio:872/440!important;}}
+
+
+/* AMIR STORE brand palette refresh — colors only; layout, sizing and motion remain unchanged. */
+:root{--ink:#09143d;--muted:#66708a;--cream:#f5f6fc;--green:#09143d;--lime:#74b94a;--line:#e1e4ef}
+body{background:#fff!important;color:#09143d!important}
+.topbar{background:#fffffff0!important;border-color:#e1e4ef!important}
+.brand-mark,.primary,.about-badge{background:#09143d!important;color:#fff!important}
+.brand small,nav,.hero-copy>p,.hero-points,.trust-strip small,.section-head>p,.product-info p,.contact p,footer{color:#66708a!important}
+nav a:hover,.eyebrow,.detail-hint,.category-card small,.detail-category{color:#4b8c38!important}
+.cart-btn{background:#eef0f8!important;color:#09143d!important}
+.cart-btn span{background:#09143d!important;color:#fff!important}
+.hero{background:#f5f6fc!important}
+.hero h1{color:#09143d!important}
+.secondary{background:#fff!important;border-color:#dfe3ef!important;color:#09143d!important}
+.whatsapp{background:#eaf4e7!important;color:#276b35!important}
+.orb{background:#e9edf8!important}
+.pack{background:linear-gradient(135deg,#fff,#e7eaf3)!important;border-color:#d5dbea!important;box-shadow:0 25px 45px #09143d20!important}
+.pack:before{background:#d0d6e8!important}
+.pack i{background:#c3cbe0!important}
+.art-label{color:#66708a!important}
+.trust-strip{border-color:#e1e4ef!important}
+.category-card{background:#f8f9fd!important;border-color:#e1e4ef!important;color:#09143d!important}
+.category-card:hover{border-color:#a8c99a!important;background:#f1f5ee!important}
+.cat-icon{background:#eaf2e6!important;color:#4b8c38!important}
+.products-section{background:#f7f8fc!important}
+.filters input,.filters select{border-color:#dfe3ef!important;color:#09143d!important}
+.product-card{background:#fff!important;border-color:#e1e4ef!important}
+.product-visual{background:radial-gradient(circle at 50% 45%,#f7f8fc,#eef0f7)!important}
+.product-visual>span{color:#6b7897!important}
+.product-visual small{color:#09143d!important}
+.product-bottom b{color:#315f36!important}
+.product-bottom button,.qty button{background:#edf2e9!important;color:#315f36!important}
+.about-badge{box-shadow:15px 15px 0 #edf0f8!important}
+.about-badge small{color:#dfe5f5!important}
+.contact{background:#f1f3fa!important}
+.contact .phone{color:#09143d!important}
+.overlay{background:#09143d66!important}
+.cart-drawer{background:#fff!important}
+.drawer-head{border-color:#e1e4ef!important}
+.drawer-head button{background:#f1f3fa!important;color:#09143d!important}
+.cart-item{border-color:#e1e4ef!important}
+.drawer-foot{border-color:#e1e4ef!important}
