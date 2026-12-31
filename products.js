@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1032,
+    name: "فوم پیتزایی",
+    category: "محصولات فومی",
+    description: "ظرف فومی پیتزایی؛ مناسب بسته‌بندی و عرضه پیتزا.",
+    image: "./images/36.jpg?v=20261231-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▣"
+  },
+
+  {
     id: 1031,
     name: "لیوان اقتصادی",
     brand: "Pira Plastic",
