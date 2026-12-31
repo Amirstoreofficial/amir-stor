@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1037,
+    name: "سیخ جوجه چوبی",
+    category: "محصولات چوبی",
+    description: "سیخ چوبی مناسب تهیه و سرو جوجه و انواع کباب.",
+    image: "./images/41.png?v=20261231-1",
+    price: null,
+    packPrice: null,
+    unit: "بسته",
+    salesUnits: ["بسته"],
+    motion: true,
+    symbol: "▤"
+  },
+
+  {
     id: 1036,
     name: "کیسه زباله",
     category: "کیسه‌ها",
