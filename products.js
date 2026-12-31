@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1033,
+    name: "کاور کفش",
+    category: "کیسه‌ها",
+    description: "کاور کفش؛ مناسب پوشاندن کفش و حفظ نظافت محیط.",
+    image: "./images/37.jpg?v=20261231-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▤"
+  },
+
+  {
     id: 1032,
     name: "فوم پیتزایی",
     category: "محصولات فومی",
