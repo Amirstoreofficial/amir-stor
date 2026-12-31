@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1035,
+    name: "دستمال کاغذی توالت",
+    category: "محصولات سلولزی",
+    description: "بسته ۱۶ عددی",
+    image: "./images/39.png?v=20261231-1",
+    price: null,
+    packPrice: null,
+    unit: "بسته",
+    salesUnits: ["بسته"],
+    motion: true,
+    symbol: "▤"
+  },
+
+  {
     id: 1034,
     name: "خلال دندان",
     category: "محصولات سلولزی",
