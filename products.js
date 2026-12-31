@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1036,
+    name: "کیسه زباله",
+    category: "کیسه‌ها",
+    description: "بسته ۳ رول، ۳۰ عددی؛ ابعاد ۷۰×۹۰ سانتی‌متر.",
+    image: "./images/40.png?v=20261231-1",
+    price: null,
+    packPrice: null,
+    unit: "بسته",
+    salesUnits: ["بسته"],
+    motion: true,
+    symbol: "▤"
+  },
+
+  {
     id: 1035,
     name: "دستمال کاغذی توالت",
     category: "محصولات سلولزی",
