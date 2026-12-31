@@ -107,3 +107,9 @@
 .detail-content>p{color:#66708a!important}
 .detail-spec{background:#f5f6fc!important;border-color:#e1e4ef!important}
 .detail-spec small,.detail-spec span{color:#66708a!important}
+
+
+/* Hide the main navigation bar only while a product detail modal is open. */
+body.modal-open .topbar{
+  display:none!important;
+}
