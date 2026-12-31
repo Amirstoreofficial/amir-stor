@@ -5,7 +5,7 @@ window.AMIR_PRODUCTS = [
     name: "کاور کفش",
     category: "کیسه‌ها",
     description: "کاور کفش؛ مناسب پوشاندن کفش و حفظ نظافت محیط.",
-    image: "./images/37.jpg?v=20261231-1",
+    image: "./images/37.png?v=20261231-2",
     price: null,
     packPrice: null,
     unit: "عدد",
