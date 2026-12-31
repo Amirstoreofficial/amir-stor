@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1038,
+    name: "کارد یکبار مصرف",
+    category: "ظروف پلاستیکی",
+    description: "برند TEB؛ بسته ۵۰ عددی.",
+    image: "./images/42.png?v=20261231-1",
+    price: null,
+    packPrice: null,
+    unit: "بسته",
+    salesUnits: ["بسته"],
+    motion: true,
+    symbol: "▤"
+  },
+
+  {
     id: 1037,
     name: "سیخ جوجه چوبی",
     category: "محصولات چوبی",
