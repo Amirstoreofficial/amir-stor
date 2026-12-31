@@ -1,6 +1,20 @@
 // اطلاعات محصولات ثبت‌شده فروشگاه امیر
 window.AMIR_PRODUCTS = [
   {
+    id: 1034,
+    name: "خلال دندان",
+    category: "محصولات سلولزی",
+    description: "خلال دندان چوبی در بسته‌بندی محفظه‌ای درب‌دار؛ مناسب استفاده در پذیرایی و سرو مواد غذایی.",
+    image: "./images/38.png?v=20261231-1",
+    price: null,
+    packPrice: null,
+    unit: "عدد",
+    salesUnits: ["عدد", "بسته"],
+    motion: true,
+    symbol: "▤"
+  },
+
+  {
     id: 1033,
     name: "کاور کفش",
     category: "کیسه‌ها",
